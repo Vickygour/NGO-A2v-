@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --brand-500: #3b82f6; /* blue-500 */
+  --brand-600: #2563eb; /* blue-600 */
+  --brand-700: #1d4ed8; /* blue-700 */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Inter, Poppins, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  color: #0f172a;
+  background: #ffffff;
+}
+
+.brand-500 { color: var(--brand-500); }
+.brand-600 { color: var(--brand-600); }
+.bg-brand-600 { background-color: var(--brand-600); }
+.border-brand-500 { border-color: var(--brand-500); }
+.hover\:text-brand-600:hover { color: var(--brand-600); }
+.text-brand-600 { color: var(--brand-600); }
+
+/* Subtle fade/slide utility driven by data-animate + data-animate-once */
+[data-animate] {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 600ms ease, transform 600ms ease;
+}
+[data-animate="in"] {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Button hover refinements */
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-lg bg-blue-600 text-white px-6 py-3 font-semibold transition-transform duration-200 hover:bg-blue-700 active:scale-[0.98];
+}
+.btn-outline {
+  @apply inline-flex items-center justify-center rounded-lg border-2 border-blue-700 text-blue-700 px-6 py-3 font-semibold transition-colors duration-200 hover:bg-blue-700 hover:text-white;
+}
+
+
+
